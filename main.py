@@ -24,6 +24,7 @@ def main() -> int:
         return 1
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
+    # entry.png is the exact filename the kit gate reads.
     dst = os.path.join(out_dir, "entry.png")
     shutil.copyfile(src, dst)
     print(f"wrote {size} bytes to {dst}")
